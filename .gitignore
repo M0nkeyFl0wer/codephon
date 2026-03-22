@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.pyc
+__pycache__/
+.env
+*.wav
+*.mp3
+*.onnx
+*.pth
+/analysis/*.wav
+/analysis/*.mp3
+venv/
+.venv/
+models/
